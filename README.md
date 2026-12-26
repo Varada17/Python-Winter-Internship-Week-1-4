@@ -62,3 +62,75 @@ Through these exercises, I gained practical experience in Python fundamentals, u
 ---
 
 **Submitted as part of the Python Programming Winter Internship – Week 1.**
+
+FOR WEEK 2
+# Python Programming Winter Internship – Weeks 1 to 4
+
+## Project Overview
+
+This repository contains the Python programming tasks completed during my Python Programming Winter Internship.
+
+The internship focuses on developing practical Python programming skills through hands-on exercises, problem-solving, and real-world programming concepts.
+
+## Weekly Progress
+
+### Week 1 – Python Fundamentals
+Topics covered:
+- Python variables and data types
+- Basic input and output
+- Arithmetic operations
+- Conditional statements
+- Basic problem-solving
+
+Tasks:
+- Python Basics
+- Simple Calculator
+- Student Grading System
+
+### Week 2 – Loops and Lists
+Topics covered:
+- For loops and while loops
+- Python lists
+- List operations
+- Mathematical calculations
+- Random module
+- Basic game development
+
+Tasks:
+1. **Multiplication Table:** Generate the multiplication table of a user-entered number using a for loop.
+2. **Student Marks Analysis:** Store marks of 10 students and calculate the highest marks, lowest marks, class average, and number of students scoring above average.
+3. **Number Guessing Game:** Develop an interactive number guessing game using a while loop and Python's random module.
+
+## Technologies Used
+- Python
+- Google Colab
+- GitHub
+
+## Repository Structure
+
+```text
+Python-Winter-Internship-Week-1-4/
+│
+├── README.md
+│
+├── Week-1 Tasks (existing files)
+│
+└── Week-2/
+    ├── task1_multiplication_table.py
+    ├── task2_student_marks_analysis.py
+    ├── task3_number_guessing_game.py
+    └── Python Week 2 Notebook (.ipynb)
+```
+
+## Learning Outcomes
+
+- Improved understanding of Python fundamentals.
+- Practical experience with loops and lists.
+- Developed problem-solving and logical thinking skills.
+- Learned to organise and maintain programming projects using GitHub.
+
+## Author
+
+**Varada Ravindra Hartalkar**
+
+BE – Artificial Intelligence and Data Science
