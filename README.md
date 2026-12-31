@@ -134,3 +134,51 @@ Python-Winter-Internship-Week-1-4/
 **Varada Ravindra Hartalkar**
 
 BE – Artificial Intelligence and Data Science
+
+
+---
+
+## Week 3 – Functions and Dictionaries
+
+### Objective
+Understand Python functions and dictionaries and apply them to develop reusable programs and manage data efficiently.
+
+### Tasks Completed
+
+**Task 1: Functions and Dictionaries**
+- Explained Python functions and dictionaries with examples.
+- Demonstrated function definition, parameters and return values.
+- Created a dictionary to store and access student information.
+
+**Task 2: Menu-Driven Phone Book Application**
+- Developed a phone book application using Python dictionaries and functions.
+- Implemented options to add, search, update and delete contacts.
+- Added an option to display all saved contacts.
+- Created a repeating menu that continues until the user selects Exit.
+- Tested contact management operations and search functionality.
+
+**Task 3: Word Analysis Function**
+- Created a function to analyse words in a given sentence.
+- Calculated the total number of words.
+- Identified the longest word.
+- Used a dictionary to calculate the frequency of each word.
+
+### Files
+- `python_week3.ipynb` – Google Colab notebook containing all three Week 3 activities.
+
+### Technologies Used
+- Python 3
+- Google Colab
+- Dictionaries and Functions
+- GitHub
+
+### Google Colab Notebook
+[Week 3 – Functions and Dictionaries](https://colab.research.google.com/drive/1Ukh-a7TdJh-uvvMwAhCdbaVrd4ZLeZ2H?usp=sharing)
+
+### Learning Outcomes
+- Understood the use of functions for reusable code.
+- Learned to store and manage information using dictionaries.
+- Practised implementing menu-driven applications.
+- Gained experience in word processing and frequency counting using dictionaries.
+
+**Submitted as part of the Python Programming Winter Internship – Week 3.**
