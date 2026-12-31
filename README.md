@@ -182,3 +182,56 @@ Understand Python functions and dictionaries and apply them to develop reusable 
 - Gained experience in word processing and frequency counting using dictionaries.
 
 **Submitted as part of the Python Programming Winter Internship – Week 3.**
+
+---
+
+## Week 4 – Mini Project: Expense Tracker
+
+### Objective
+Develop a Python-based Expense Tracker application to record, manage and analyse daily expenses, with CSV file storage for maintaining expense records.
+
+### Tasks Completed
+
+**Mini Project: Expense Tracker**
+
+- Developed an expense tracker using Python functions and dictionaries.
+- Implemented functionality to add and view expenses.
+- Stored expense details including date, category and amount.
+- Used CSV file handling to save and load expense records.
+- Implemented category-wise expense summaries.
+- Calculated total spending, highest spending category and average expense per recorded day.
+- Added 15 sample expenses across different categories.
+- Tested the application using its interactive menu.
+
+### Sample Results
+
+- Total expenses recorded during testing: 16
+- Total spending: ₹7,620
+- Highest spending category: Shopping
+- Shopping expenses: ₹2,650
+- Average expense per recorded day: ₹544.29
+
+### Files
+- `python_week3,4.ipynb` – Notebook containing Week 3 and Week 4 activities.
+
+### Technologies Used
+- Python 3
+- Google Colab
+- CSV File Handling
+- Dictionaries and Functions
+- GitHub
+
+### Google Colab Notebook
+[Python Internship – Weeks 3 and 4](https://colab.research.google.com/drive/1Ukh-a7TdJh-uvvMwAhCdbaVrd4ZLeZ2H?usp=sharing)
+
+### Learning Outcomes
+- Practised building a small application using Python.
+- Learned to store and retrieve records using CSV files.
+- Applied dictionaries and functions to manage expense data.
+- Gained experience in calculating and presenting expense summaries.
+
+**Submitted as part of the Python Programming Winter Internship – Week 4.**
+
+---
+
+## Python Programming Winter Internship – Weeks 1 to 4: Completed
